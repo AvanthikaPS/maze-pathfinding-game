@@ -1,0 +1,1476 @@
+fileFormatVersion: 2
+guid: 7375825e2149ddd499e620208f90bab3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5176538920265008505
+    second: HP, Hunger and Stamina bars_0
+  - first:
+      213: -5777957174460981250
+    second: HP, Hunger and Stamina bars_1
+  - first:
+      213: -4171585257888220038
+    second: HP, Hunger and Stamina bars_2
+  - first:
+      213: 6801467117813573950
+    second: HP, Hunger and Stamina bars_3
+  - first:
+      213: -4232733881367178828
+    second: HP, Hunger and Stamina bars_4
+  - first:
+      213: -2555899548834388181
+    second: HP, Hunger and Stamina bars_5
+  - first:
+      213: -1935084075376505878
+    second: HP, Hunger and Stamina bars_6
+  - first:
+      213: 555212080906560732
+    second: HP, Hunger and Stamina bars_7
+  - first:
+      213: 1995073029749364339
+    second: HP, Hunger and Stamina bars_8
+  - first:
+      213: 2928748240917306303
+    second: HP, Hunger and Stamina bars_9
+  - first:
+      213: -6966007933977208817
+    second: HP, Hunger and Stamina bars_10
+  - first:
+      213: -6897702489688170852
+    second: HP, Hunger and Stamina bars_11
+  - first:
+      213: 6900923276371385977
+    second: HP, Hunger and Stamina bars_12
+  - first:
+      213: 7568866856266425392
+    second: HP, Hunger and Stamina bars_13
+  - first:
+      213: 8455054328613095745
+    second: HP, Hunger and Stamina bars_14
+  - first:
+      213: -5988837816204939178
+    second: HP, Hunger and Stamina bars_15
+  - first:
+      213: -312565578046077722
+    second: HP, Hunger and Stamina bars_16
+  - first:
+      213: 6428375053976235807
+    second: HP, Hunger and Stamina bars_17
+  - first:
+      213: 5731170188122125578
+    second: HP, Hunger and Stamina bars_18
+  - first:
+      213: 1289165678572782950
+    second: HP, Hunger and Stamina bars_19
+  - first:
+      213: -8407338475314390257
+    second: HP, Hunger and Stamina bars_20
+  - first:
+      213: 167735983278008999
+    second: HP, Hunger and Stamina bars_21
+  - first:
+      213: -9163577419904465702
+    second: HP, Hunger and Stamina bars_22
+  - first:
+      213: 3001866034673778480
+    second: HP, Hunger and Stamina bars_23
+  - first:
+      213: 240951811808339984
+    second: HP, Hunger and Stamina bars_24
+  - first:
+      213: 3891113407054557311
+    second: HP, Hunger and Stamina bars_25
+  - first:
+      213: 203385771762752607
+    second: HP, Hunger and Stamina bars_26
+  - first:
+      213: -7786894831538548433
+    second: HP, Hunger and Stamina bars_27
+  - first:
+      213: 6973108378395844362
+    second: HP, Hunger and Stamina bars_28
+  - first:
+      213: 6905757228099927717
+    second: HP, Hunger and Stamina bars_29
+  - first:
+      213: 667430530595784556
+    second: HP, Hunger and Stamina bars_30
+  - first:
+      213: -3619947489645935778
+    second: HP, Hunger and Stamina bars_31
+  - first:
+      213: 2395497935834666510
+    second: HP, Hunger and Stamina bars_32
+  - first:
+      213: 5530604203361190751
+    second: HP, Hunger and Stamina bars_33
+  - first:
+      213: 1158878075090626960
+    second: HP, Hunger and Stamina bars_34
+  - first:
+      213: 3303854629571522381
+    second: HP, Hunger and Stamina bars_35
+  - first:
+      213: 6754327987914196373
+    second: HP, Hunger and Stamina bars_36
+  - first:
+      213: -6109204056928970539
+    second: HP, Hunger and Stamina bars_37
+  - first:
+      213: -3605569446103380497
+    second: HP, Hunger and Stamina bars_38
+  - first:
+      213: 699311759180902555
+    second: HP, Hunger and Stamina bars_39
+  - first:
+      213: 7296087463120451226
+    second: HP, Hunger and Stamina bars_40
+  - first:
+      213: 4664276851723078696
+    second: HP, Hunger and Stamina bars_41
+  - first:
+      213: 5303479662618905534
+    second: HP, Hunger and Stamina bars_42
+  - first:
+      213: -5315447216171508871
+    second: HP, Hunger and Stamina bars_43
+  - first:
+      213: 2702029922716933777
+    second: HP, Hunger and Stamina bars_44
+  - first:
+      213: -1819395563640321080
+    second: HP, Hunger and Stamina bars_45
+  - first:
+      213: 2618499537326249754
+    second: HP, Hunger and Stamina bars_46
+  - first:
+      213: -2282166470303058908
+    second: HP, Hunger and Stamina bars_47
+  - first:
+      213: 1920752524945397830
+    second: HP, Hunger and Stamina bars_48
+  - first:
+      213: 3482501217287068110
+    second: HP, Hunger and Stamina bars_49
+  - first:
+      213: -6994864462238282060
+    second: HP, Hunger and Stamina bars_50
+  - first:
+      213: 2212645470827696707
+    second: HP, Hunger and Stamina bars_51
+  - first:
+      213: 38617250004166890
+    second: HP, Hunger and Stamina bars_52
+  - first:
+      213: -8469923359569742217
+    second: HP, Hunger and Stamina bars_53
+  - first:
+      213: -3457456285363308823
+    second: HP, Hunger and Stamina bars_54
+  - first:
+      213: -4930224394736073655
+    second: HP, Hunger and Stamina bars_55
+  - first:
+      213: -4590275208074648394
+    second: HP, Hunger and Stamina bars_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9754164b8b2c6d740800000000000000
+      internalID: 5176538920265008505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1280
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff55d0109290dfa0800000000000000
+      internalID: -5777957174460981250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1280
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cf0595f4d8b16c0800000000000000
+      internalID: -4171585257888220038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3927c4de4aa36e50800000000000000
+      internalID: 6801467117813573950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_4
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1200
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1595cf5fe4245c0800000000000000
+      internalID: -4232733881367178828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1200
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27252ee6ee978cd0800000000000000
+      internalID: -2555899548834388181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb0ba439433525e0800000000000000
+      internalID: -1935084075376505878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_7
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1120
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4e079227284b700800000000000000
+      internalID: 555212080906560732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_8
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1120
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3765c27a95cefab10800000000000000
+      internalID: 1995073029749364339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb1d68020105a820800000000000000
+      internalID: 2928748240917306303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_10
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1040
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f085cb801b4c35f90800000000000000
+      internalID: -6966007933977208817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_11
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1040
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e1fc791207640a0800000000000000
+      internalID: -6897702489688170852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e575e382105cf50800000000000000
+      internalID: 6900923276371385977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_13
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 960
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034ecffdd440a0960800000000000000
+      internalID: 7568866856266425392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_14
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 960
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149cc957d13665570800000000000000
+      internalID: 8455054328613095745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650bda38cbf53eca0800000000000000
+      internalID: -5988837816204939178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_16
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 880
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e48c87434b89abf0800000000000000
+      internalID: -312565578046077722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_17
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 880
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f6c377d0d263950800000000000000
+      internalID: 6428375053976235807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05f35acbe4398f40800000000000000
+      internalID: 5731170188122125578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_19
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 800
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665c4f7ba5904e110800000000000000
+      internalID: 1289165678572782950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_20
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 800
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b59606332235b80800000000000000
+      internalID: -8407338475314390257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa2653fcfae35200800000000000000
+      internalID: 167735983278008999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_22
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 720
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4cdc623ee64d080800000000000000
+      internalID: -9163577419904465702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_23
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 720
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f7a040145c8a920800000000000000
+      internalID: 3001866034673778480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018a2de6568085300800000000000000
+      internalID: 240951811808339984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_25
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 640
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f703f381703000630800000000000000
+      internalID: 3891113407054557311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_26
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 640
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c9946284292d200800000000000000
+      internalID: 203385771762752607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21d1de48646fe390800000000000000
+      internalID: -7786894831538548433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 560
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f9592002575c060800000000000000
+      internalID: 6973108378395844362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_29
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 560
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae7bf55c9d26df50800000000000000
+      internalID: 6905757228099927717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6789680880334900800000000000000
+      internalID: 667430530595784556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_31
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 480
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53461effec53cdc0800000000000000
+      internalID: -3619947489645935778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_32
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 480
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e065b954ea48e3120800000000000000
+      internalID: 2395497935834666510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5340a67837a0cc40800000000000000
+      internalID: 5530604203361190751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_34
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 400
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099e3c32879251010800000000000000
+      internalID: 1158878075090626960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_35
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 400
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fe321f746a9dd20800000000000000
+      internalID: 3303854629571522381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595ca10e4813cbd50800000000000000
+      internalID: 6754327987914196373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_37
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 320
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d89f56374fb73ba0800000000000000
+      internalID: -6109204056928970539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_38
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed810021b176fdc0800000000000000
+      internalID: -3605569446103380497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b903b31075474b900800000000000000
+      internalID: 699311759180902555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_40
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 240
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96b97134e8e04560800000000000000
+      internalID: 7296087463120451226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_41
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 240
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c08019517dab040800000000000000
+      internalID: 4664276851723078696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb88e377aeb99940800000000000000
+      internalID: 5303479662618905534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 160
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b12c95becbb36b0800000000000000
+      internalID: -5315447216171508871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_44
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ed40416e98f7520800000000000000
+      internalID: 2702029922716933777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb0c4bdf5530c6e0800000000000000
+      internalID: -1819395563640321080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_46
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a171bdea477c65420800000000000000
+      internalID: 2618499537326249754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_47
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 80
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424774bcfad1450e0800000000000000
+      internalID: -2282166470303058908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6481eceae32e7aa10800000000000000
+      internalID: 1920752524945397830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_49
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9d242f764545030800000000000000
+      internalID: 3482501217287068110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP, Hunger and Stamina bars_50
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be884cf4df3dee90800000000000000
+      internalID: -6994864462238282060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec9b5989ea9ea8f498a7a3214abe0cfd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":17.0},"gridSpriteSize":{"x":240.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HP, Hunger and Stamina bars_0: 5176538920265008505
+      HP, Hunger and Stamina bars_1: -5777957174460981250
+      HP, Hunger and Stamina bars_10: -6966007933977208817
+      HP, Hunger and Stamina bars_11: -6897702489688170852
+      HP, Hunger and Stamina bars_12: 6900923276371385977
+      HP, Hunger and Stamina bars_13: 7568866856266425392
+      HP, Hunger and Stamina bars_14: 8455054328613095745
+      HP, Hunger and Stamina bars_15: -5988837816204939178
+      HP, Hunger and Stamina bars_16: -312565578046077722
+      HP, Hunger and Stamina bars_17: 6428375053976235807
+      HP, Hunger and Stamina bars_18: 5731170188122125578
+      HP, Hunger and Stamina bars_19: 1289165678572782950
+      HP, Hunger and Stamina bars_2: -4171585257888220038
+      HP, Hunger and Stamina bars_20: -8407338475314390257
+      HP, Hunger and Stamina bars_21: 167735983278008999
+      HP, Hunger and Stamina bars_22: -9163577419904465702
+      HP, Hunger and Stamina bars_23: 3001866034673778480
+      HP, Hunger and Stamina bars_24: 240951811808339984
+      HP, Hunger and Stamina bars_25: 3891113407054557311
+      HP, Hunger and Stamina bars_26: 203385771762752607
+      HP, Hunger and Stamina bars_27: -7786894831538548433
+      HP, Hunger and Stamina bars_28: 6973108378395844362
+      HP, Hunger and Stamina bars_29: 6905757228099927717
+      HP, Hunger and Stamina bars_3: 6801467117813573950
+      HP, Hunger and Stamina bars_30: 667430530595784556
+      HP, Hunger and Stamina bars_31: -3619947489645935778
+      HP, Hunger and Stamina bars_32: 2395497935834666510
+      HP, Hunger and Stamina bars_33: 5530604203361190751
+      HP, Hunger and Stamina bars_34: 1158878075090626960
+      HP, Hunger and Stamina bars_35: 3303854629571522381
+      HP, Hunger and Stamina bars_36: 6754327987914196373
+      HP, Hunger and Stamina bars_37: -6109204056928970539
+      HP, Hunger and Stamina bars_38: -3605569446103380497
+      HP, Hunger and Stamina bars_39: 699311759180902555
+      HP, Hunger and Stamina bars_4: -4232733881367178828
+      HP, Hunger and Stamina bars_40: 7296087463120451226
+      HP, Hunger and Stamina bars_41: 4664276851723078696
+      HP, Hunger and Stamina bars_42: 5303479662618905534
+      HP, Hunger and Stamina bars_43: -5315447216171508871
+      HP, Hunger and Stamina bars_44: 2702029922716933777
+      HP, Hunger and Stamina bars_45: -1819395563640321080
+      HP, Hunger and Stamina bars_46: 2618499537326249754
+      HP, Hunger and Stamina bars_47: -2282166470303058908
+      HP, Hunger and Stamina bars_48: 1920752524945397830
+      HP, Hunger and Stamina bars_49: 3482501217287068110
+      HP, Hunger and Stamina bars_5: -2555899548834388181
+      HP, Hunger and Stamina bars_50: -6994864462238282060
+      HP, Hunger and Stamina bars_6: -1935084075376505878
+      HP, Hunger and Stamina bars_7: 555212080906560732
+      HP, Hunger and Stamina bars_8: 1995073029749364339
+      HP, Hunger and Stamina bars_9: 2928748240917306303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
