@@ -1133,7 +1133,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!1 &1588948837
 GameObject:
   m_ObjectHideFlags: 0
@@ -1655,7 +1655,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!1 &1776332802
 GameObject:
   m_ObjectHideFlags: 0
@@ -1831,7 +1831,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!1 &2040106325
 GameObject:
   m_ObjectHideFlags: 0
@@ -2219,7 +2219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -37,6 +37,8 @@ public class AStarPathfinder : MonoBehaviour
 
         List<Node> openSet = new List<Node>();
         HashSet<Node> closedSet = new HashSet<Node>();
+        startNode.gCost = 0;
+        startNode.hCost = GetDistance(startNode, targetNode);
 
         openSet.Add(startNode);
 
@@ -47,7 +49,7 @@ public class AStarPathfinder : MonoBehaviour
             for (int i = 1; i < openSet.Count; i++)
             {
                 if (openSet[i].fCost < currentNode.fCost ||
-                   (openSet[i].fCost == currentNode.fCost &&
+                (openSet[i].fCost == currentNode.fCost &&
                     openSet[i].hCost < currentNode.hCost))
                 {
                     currentNode = openSet[i];
@@ -63,16 +65,12 @@ public class AStarPathfinder : MonoBehaviour
                 return finalPath;
             }
 
-            foreach (Node neighbour in grid.GetNeighbours(currentNode))
+            foreach (Node neighbour in grid.GetNeighbours(currentNode)) // ✅ THIS WAS MISSING
             {
-            if (!neighbour.IsWalkable ||
-                neighbour.timedTrap != null && neighbour.timedTrap.IsActive() ||
-                closedSet.Contains(neighbour))
-                continue;
+                if (!neighbour.IsWalkable || closedSet.Contains(neighbour))
+                    continue;
 
-                
                 int newCostToNeighbour = currentNode.gCost + neighbour.movementCost;
-
 
                 if (newCostToNeighbour < neighbour.gCost || !openSet.Contains(neighbour))
                 {

@@ -859,7 +859,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!114 &1258355398
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1459,7 +1459,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!114 &1612438391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2017,7 +2017,7 @@ GameObject:
   - component: {fileID: 2063222741}
   - component: {fileID: 2063222740}
   m_Layer: 0
-  m_Name: Exit
+  m_Name: Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2062,7 +2062,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Exit
+  m_text: Back
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2233,7 +2233,7 @@ GameObject:
   - component: {fileID: 2146403181}
   - component: {fileID: 2146403180}
   m_Layer: 0
-  m_Name: Exit Button
+  m_Name: Back Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2284,7 +2284,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f644ad8acb539440869d9e5e3df04f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
-  clickSound: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 86990753cedfb4f43b1947433f6f80d4, type: 3}
 --- !u!114 &2146403182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2333,7 +2333,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 718949894}
         m_TargetAssemblyTypeName: ModeSelectUI, Assembly-CSharp
-        m_MethodName: ExitGame
+        m_MethodName: BackToStart
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

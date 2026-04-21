@@ -14,7 +14,7 @@ public class GridPlayerMovement : MonoBehaviour
     Animator anim;
 
     public GameObject keyCollectEffect;
-    public AudioSource keySound;
+    public AudioClip keySound;
     public GameObject fireImpactEffect;
     public AudioClip hitSound;
 
@@ -155,7 +155,7 @@ public class GridPlayerMovement : MonoBehaviour
         if (lives <= 0)
         {
             lives = 0;  // 🔥 clamp to zero
-            ui.ShowCinematicMessage("GAME OVER");
+            ui.ShowCinematicMessage("0 LIVES");
             Invoke(nameof(ShowGameOverPanel), 1.5f);
             gameFinished = true;
             StopGame();   // 🔥 NEW
@@ -238,7 +238,7 @@ public class GridPlayerMovement : MonoBehaviour
                 ui.ShowMessage("Key collected!");
 
                 if (keySound != null)
-                    keySound.Play();
+                    AudioSource.PlayClipAtPoint(keySound, transform.position);
 
                 // 🔥 play disappear animation
                 KeyDisappear keyAnim = currentNode.keyObject.GetComponent<KeyDisappear>();

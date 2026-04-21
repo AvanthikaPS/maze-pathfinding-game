@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections; 
 using System.Collections.Generic;
 
 public class PathComparisonManager : MonoBehaviour
@@ -66,10 +67,34 @@ public class PathComparisonManager : MonoBehaviour
         Debug.Log("Efficiency: " + efficiency + "%");
         Debug.Log("Stars Awarded: " + stars + "⭐");
 
-        resultUI.ShowResult(aiLength, playerLength, efficiency, stars);
+        StartCoroutine(ShowResultDelayed(aiLength, playerLength, efficiency, stars));
 
         // Delay path drawing slightly so result UI appears first
         Invoke(nameof(ShowPaths), 1f);
+    }
+    IEnumerator ShowResultDelayed(int aiLength, int playerLength, float efficiency, int stars)
+    {
+        yield return new WaitForSeconds(2f);
+
+    #if !UNITY_WEBGL
+        if (FirebaseManager.Instance != null && FirebaseManager.Instance.IsReady &&
+            FirestoreManager.Instance != null)
+        {
+            FirestoreManager.Instance.SavePlayerData(
+                PlayerDataManager.playerName,
+                "AI",
+                playerLength,
+                stars * 100,
+                efficiency
+            );
+        }
+        else
+        {
+            Debug.LogWarning("Firebase not ready or FirestoreManager missing!");
+        }
+    #endif
+
+        resultUI.ShowResult(aiLength, playerLength, efficiency, stars);
     }
 
     void ShowPaths()
@@ -105,6 +130,30 @@ public class PathComparisonManager : MonoBehaviour
 
         Debug.Log("Hardcore Score: " + score);
         Debug.Log("Rank: " + rank);
+
+        StartCoroutine(ShowHardcoreResultDelayed(score, rank));
+    }
+    IEnumerator ShowHardcoreResultDelayed(int score, string rank)
+    {
+        yield return new WaitForSeconds(2f);
+
+    #if !UNITY_WEBGL
+        if (FirebaseManager.Instance != null && FirebaseManager.Instance.IsReady &&
+            FirestoreManager.Instance != null)
+        {
+            FirestoreManager.Instance.SavePlayerData(
+                PlayerDataManager.playerName,
+                "Hardcore",
+                0,
+                score,
+                0
+            );
+        }
+        else
+        {
+            Debug.LogWarning("Firebase not ready or FirestoreManager missing!");
+        }
+    #endif
 
         resultUI.ShowHardcoreResult(score, rank);
     }

@@ -56,7 +56,24 @@ public class Node
     {
         get
         {
-            return nodeType != NodeType.Wall;
+            // 🚧 Walls
+            if (nodeType == NodeType.Wall)
+                return false;
+
+            // 🚪 Doors
+            if (nodeType == NodeType.Door)
+            {
+                if (doorObject == null) return false;
+
+                Door door = doorObject.GetComponent<Door>();
+                return door != null && door.IsOpen();
+            }
+
+            // ⚠️ Active traps
+            if (timedTrap != null && timedTrap.IsActive())
+                return false;
+
+            return true;
         }
     }
 
@@ -85,7 +102,7 @@ public class Node
             case NodeType.Trap:
                 return 5;           // penalty
             case NodeType.Door:
-                return 3;           // higher cost unless unlocked
+                return 1;           // higher cost unless unlocked
             case NodeType.Key:
                 return 1;           // attractive
             case NodeType.Checkpoint:

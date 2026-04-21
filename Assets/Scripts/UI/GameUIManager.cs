@@ -27,9 +27,11 @@ public class GameUIManager : MonoBehaviour
 
     private Vector3 originalPosition;
     private Vector3 originalScale;
+    private Vector3 stepsIconOriginalScale;
 
     void Start()
     {
+        stepsIconOriginalScale = stepsIcon.localScale;
         if (staminaBarRect != null)
         {
             originalPosition = staminaBarRect.localPosition;
@@ -246,12 +248,13 @@ public class GameUIManager : MonoBehaviour
 
     public void PopStepsIcon()
     {
+        StopCoroutine(nameof(PopRoutine));
         StartCoroutine(PopRoutine(stepsIcon));
     }
 
     IEnumerator PopRoutine(RectTransform icon)
     {
-        Vector3 original = icon.localScale;
+        Vector3 original = stepsIconOriginalScale;
         Vector3 big = original * 1.3f;
 
         float t = 0;
@@ -271,6 +274,7 @@ public class GameUIManager : MonoBehaviour
             icon.localScale = Vector3.Lerp(big, original, t / 0.1f);
             yield return null;
         }
+        icon.localScale = original;
     }
 }
 

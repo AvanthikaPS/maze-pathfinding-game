@@ -54,5 +54,8 @@ TagManager:
   - name: Effects
     uniqueID: 3369194761
     locked: 0
+  - name: Overlay
+    uniqueID: 1105810115
+    locked: 0
   m_RenderingLayers:
   - Default

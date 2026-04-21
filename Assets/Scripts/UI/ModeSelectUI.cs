@@ -17,8 +17,8 @@ public class ModeSelectUI : MonoBehaviour
         // SceneManager.LoadScene("LevelSelect");
     }
 
-    public void ExitGame()
+    public void BackToStart()
     {
-        Application.Quit();
+        SceneManager.LoadScene("Start");
     }
 }

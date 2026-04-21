@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159637499219",
+    "project_id": "mazegame-33e0d",
+    "storage_bucket": "mazegame-33e0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159637499219:android:ac35f3a57e260039f785a6",
+        "android_client_info": {
+          "package_name": "com.avanthika.escapethelabyrinth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTngUOeT4gl7418jueGW6mx-DFo4pvYck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

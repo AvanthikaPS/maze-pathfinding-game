@@ -2,11 +2,12 @@ using UnityEngine;
 
 public class Door : MonoBehaviour
 {
-    public Sprite openDoorSprite;   // assign in Inspector
-    public AudioSource openSound;
+    public Sprite openDoorSprite;
+    public AudioClip openSound;
 
     private SpriteRenderer sr;
-    bool isOpen = false;
+
+    private bool isOpen = false; // ✅ MUST BE HERE (class level)
 
     void Start()
     {
@@ -19,17 +20,19 @@ public class Door : MonoBehaviour
 
         isOpen = true;
 
-        // 🔊 Play sound
         if (openSound != null)
-            openSound.Play();
+            AudioSource.PlayClipAtPoint(openSound, transform.position);
 
-        // 🚪 Change sprite
         if (sr != null && openDoorSprite != null)
             sr.sprite = openDoorSprite;
 
-        // 🚫 Disable collider (IMPORTANT)
         Collider2D col = GetComponent<Collider2D>();
         if (col != null)
             col.enabled = false;
+    }
+
+    public bool IsOpen() // ✅ used by Node
+    {
+        return isOpen;
     }
 }
