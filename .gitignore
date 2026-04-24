@@ -17,9 +17,16 @@ UserSettings/
 *.opendb
 *.VC.db
 
-# Firebase / Plugins (BIG FILES)
-Assets/Firebase/
-Assets/Plugins/
+[Mm]azeofRichesBuild/
+
+Assets/GeneratedLocalRepo/
+GeneratedLocalRepo/
+
+# Firebase native binaries
+*.so
+*.bundle
+*.aar
+
 
 # OS files
 .DS_Store
