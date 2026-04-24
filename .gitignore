@@ -16,3 +16,11 @@ UserSettings/
 *.mdb
 *.opendb
 *.VC.db
+
+# Firebase / Plugins (BIG FILES)
+Assets/Firebase/
+Assets/Plugins/
+
+# OS files
+.DS_Store
+Thumbs.db
