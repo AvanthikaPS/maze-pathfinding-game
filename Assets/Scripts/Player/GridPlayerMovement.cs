@@ -123,7 +123,12 @@ public class GridPlayerMovement : MonoBehaviour
 
             if (idleTimer >= hintDelay)
             {
-                ShowHint();
+                if (GameModeManager.Instance != null &&
+                    !GameModeManager.Instance.IsHardcore())
+                {
+                    ShowHint();
+                }
+
                 idleTimer = 0f;
             }
         }
@@ -154,11 +159,28 @@ public class GridPlayerMovement : MonoBehaviour
 
         if (lives <= 0)
         {
-            lives = 0;  // 🔥 clamp to zero
+            lives = 0;
             ui.ShowCinematicMessage("0 LIVES");
+
+        #if !UNITY_WEBGL
+            if (FirebaseManager.Instance != null && FirebaseManager.Instance.IsReady)
+            {
+                Debug.Log("🔥 Saving Hardcore Loss");
+
+                FirestoreManager.Instance.SavePlayerData(
+                    PlayerDataManager.playerName,
+                    "Hardcore",
+                    0,
+                    0,
+                    0
+                );
+            }
+        #endif
+
             Invoke(nameof(ShowGameOverPanel), 1.5f);
+
             gameFinished = true;
-            StopGame();   // 🔥 NEW
+            StopGame();
         }
         else
         {
@@ -382,6 +404,10 @@ public class GridPlayerMovement : MonoBehaviour
 
     void ShowHint()
     {
+        if (GameModeManager.Instance != null &&
+            GameModeManager.Instance.IsHardcore())
+            return;   // ❌ block in hardcore
+
         Node hintNode = pathfinder.GetNextHintNode(transform.position);
 
         if (hintNode != null)

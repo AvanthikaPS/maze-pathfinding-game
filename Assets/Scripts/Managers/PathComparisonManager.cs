@@ -72,11 +72,11 @@ public class PathComparisonManager : MonoBehaviour
         // Delay path drawing slightly so result UI appears first
         Invoke(nameof(ShowPaths), 1f);
     }
-    IEnumerator ShowResultDelayed(int aiLength, int playerLength, float efficiency, int stars)
+    public IEnumerator ShowResultDelayed(int aiLength, int playerLength, float efficiency, int stars)
     {
         yield return new WaitForSeconds(2f);
+        #if !UNITY_WEBGL
 
-    #if !UNITY_WEBGL
         if (FirebaseManager.Instance != null && FirebaseManager.Instance.IsReady &&
             FirestoreManager.Instance != null)
         {
@@ -92,8 +92,7 @@ public class PathComparisonManager : MonoBehaviour
         {
             Debug.LogWarning("Firebase not ready or FirestoreManager missing!");
         }
-    #endif
-
+        #endif
         resultUI.ShowResult(aiLength, playerLength, efficiency, stars);
     }
 
@@ -133,11 +132,11 @@ public class PathComparisonManager : MonoBehaviour
 
         StartCoroutine(ShowHardcoreResultDelayed(score, rank));
     }
-    IEnumerator ShowHardcoreResultDelayed(int score, string rank)
+    public IEnumerator ShowHardcoreResultDelayed(int score, string rank)
     {
         yield return new WaitForSeconds(2f);
+        #if !UNITY_WEBGL
 
-    #if !UNITY_WEBGL
         if (FirebaseManager.Instance != null && FirebaseManager.Instance.IsReady &&
             FirestoreManager.Instance != null)
         {
@@ -153,7 +152,7 @@ public class PathComparisonManager : MonoBehaviour
         {
             Debug.LogWarning("Firebase not ready or FirestoreManager missing!");
         }
-    #endif
+        #endif
 
         resultUI.ShowHardcoreResult(score, rank);
     }
