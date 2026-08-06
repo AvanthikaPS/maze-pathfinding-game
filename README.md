@@ -40,7 +40,3 @@ UI/
 - Online leaderboard
 - Mobile version
 - Additional AI algorithms
-
-## Author
-
-Avanthika P S
